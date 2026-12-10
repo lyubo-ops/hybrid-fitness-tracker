@@ -20,6 +20,7 @@ public interface WorkoutMapper {
     @Mapping(target = "userId", source = "user.id")
     WorkoutSessionResponse toSessionResponse(WorkoutSession session);
 
+
     List<WorkoutSessionResponse> toSessionResponses(List<WorkoutSession> sessions);
 
     @Mapping(target = "exerciseId", source = "exercise.id")
@@ -32,6 +33,7 @@ public interface WorkoutMapper {
     @Mapping(target = "user", ignore = true)
     @Mapping(target = "strengthSets", ignore = true)
     @Mapping(target = "cardioLogs", ignore = true)
+    @Mapping(target = "volumeByExercise", ignore = true)
     WorkoutSession toSessionEntity(CreateWorkoutRequest request);
 
     @Mapping(target = "id", ignore = true)
