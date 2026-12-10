@@ -1,0 +1,12 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="HybridFitnessTracker (H2)" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.fitness.tracker.HybridFitnessTrackerApplication" />
+    <module name="hybrid-fitness-tracker" />
+    <envs>
+      <env name="SPRING_PROFILES_ACTIVE" value="h2" />
+    </envs>
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

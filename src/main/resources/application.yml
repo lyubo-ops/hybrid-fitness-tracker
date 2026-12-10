@@ -1,6 +1,8 @@
 spring:
   application:
     name: hybrid-fitness-tracker
+  profiles:
+    default: h2
   datasource:
     url: ${DB_URL:jdbc:postgresql://localhost:5432/fitness_tracker}
     username: ${DB_USERNAME:fitness}
